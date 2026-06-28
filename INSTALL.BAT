@@ -1,0 +1,45 @@
+@ECHO OFF
+CLS
+ECHO.
+ECHO  GOONING TO ANIME 6
+ECHO  Version 1.1 Shareware
+ECHO  Copyright 1996 GoonSoft Entertainment
+ECHO.
+ECHO  THE MOST ADVANCED GAME EVER CREATED
+ECHO  OVER 6 POLYGONS ON SCREEN
+ECHO.
+ECHO ------------------------------------------------
+ECHO.
+IF "%1"=="" GOTO NOARG
+SET DEST=%1
+GOTO DOINST
+:NOARG
+SET DEST=C:\GOON6
+ECHO  This will install Gooning to Anime 6 to %DEST%
+ECHO.
+PAUSE
+:DOINST
+ECHO  Installing...
+IF NOT EXIST %DEST% MKDIR %DEST%
+COPY GOON6.EXE %DEST% >NUL
+COPY *.MID %DEST% >NUL
+COPY *.WAV %DEST% >NUL
+COPY README.TXT %DEST% >NUL
+COPY GOON6.INI %DEST% >NUL
+ECHO.
+ECHO  Installation complete!
+ECHO.
+ECHO  To play:
+ECHO   1. Start Windows 3.1
+ECHO   2. File -^> Run -^> %DEST%\GOON6.EXE
+ECHO.
+ECHO  System Requirements:
+ECHO   - Windows 3.1 / 486 DX33+
+ECHO   - VGA 256-color
+ECHO   - Sound Blaster compatible
+ECHO   - 4 MB RAM
+ECHO.
+ECHO  THANK YOU FOR PLAYING
+ECHO  GOONING TO ANIME 7 - COMING SOMEDAY - MAYBE
+ECHO.
+
